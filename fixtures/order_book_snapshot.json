@@ -1,0 +1,58 @@
+{
+    "instrument": "BTC_USD",
+    "timestamp": "2026-04-15T08:00:00.000Z",
+    "bids": [
+        {
+            "price": 99.50,
+            "quantity": 500,
+            "orderId": "B001"
+        },
+        {
+            "price": 99.00,
+            "quantity": 350,
+            "orderId": "B002"
+        },
+        {
+            "price": 98.50,
+            "quantity": 800,
+            "orderId": "B003"
+        },
+        {
+            "price": 98.00,
+            "quantity": 200,
+            "orderId": "B004"
+        },
+        {
+            "price": 97.50,
+            "quantity": 600,
+            "orderId": "B005"
+        }
+    ],
+    "asks": [
+        {
+            "price": 100.00,
+            "quantity": 450,
+            "orderId": "A001"
+        },
+        {
+            "price": 100.50,
+            "quantity": 300,
+            "orderId": "A002"
+        },
+        {
+            "price": 101.00,
+            "quantity": 700,
+            "orderId": "A003"
+        },
+        {
+            "price": 101.50,
+            "quantity": 250,
+            "orderId": "A004"
+        },
+        {
+            "price": 102.00,
+            "quantity": 400,
+            "orderId": "A005"
+        }
+    ]
+}

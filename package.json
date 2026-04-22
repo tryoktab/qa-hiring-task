@@ -1,0 +1,18 @@
+{
+    "name": "qa-hiring-task",
+    "version": "1.0.0",
+    "description": "QA Engineer Technical Assignment – CLOB Matching Engine & Price Feed",
+    "private": true,
+    "scripts": {
+        "test": "jest --coverage",
+        "lint": "eslint ."
+    },
+    "devDependencies": {
+        "eslint": "^8.57.1",
+        "jest": "^30.3.0"
+    },
+    "dependencies": {
+        "csv-parser": "^3.2.0",
+        "js-yaml": "^4.1.1"
+    }
+}
